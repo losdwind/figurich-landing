@@ -1,4 +1,7 @@
 *
+!.git
+!.git/**
 !public
 !public/**
 !vercel.json
+
