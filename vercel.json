@@ -2,6 +2,7 @@
   "version": 2,
   "buildCommand": "echo 'No build needed'",
   "outputDirectory": "public",
+  "ignoreCommand": "PREV=\"${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}\"; git cat-file -e \"${PREV}^{commit}\" 2>/dev/null || PREV=\"HEAD^\"; git diff --quiet \"$PREV\" HEAD -- public vercel.json",
   "headers": [
     {
       "source": "/(.*)",
