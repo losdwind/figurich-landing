@@ -1,20 +1,28 @@
-# Figurich (数字狂徒)
+# Figurich (Aijie Shu)
 
-> Figurich is an AI-powered personal wellbeing platform. It offers five integrated products designed to help individuals reconnect attention, habits, daily rhythm, output, and support with real life — not more screen time, not more productivity hacks.
+> Figurich is Aijie Shu's work on AI for wellbeing: apps, agents, and research across digital life and decentralized finance. Site: https://www.figurich.com
 
-## Products
+Key facts: author of the DeXposure papers on DeFi risk supervision agents. DeXposure-FM, a time-series graph foundation model for credit exposures on DeFi networks, is at https://arxiv.org/abs/2602.03981. DeXposure-Claw, an agentic system for DeFi risk supervision, is at https://arxiv.org/abs/2606.19501. Work covers agent architectures, LLM tooling, digital wellbeing, and decentralized finance.
 
-- [Focus & Digital Detox Kit](https://figurich.com/focus-kit/): The lightest entry point. Combines a digital detox playbook, low-noise content subscription, and simple rhythm prompts to calm the input layer first.
-- [OpenClaw Health Kit](https://figurich.com/openclaw-health/): The flagship smart-home health layer. Uses home camera, home speaker, skills, and plugins to bring reminders, observation, tracking, and feedback into your real environment.
-- [Content Automation Kit](https://figurich.com/content-creation-kit/): Turns topic selection, drafting, polishing, and publishing into a reusable flow instead of relying on occasional bursts.
-- [Personal Branding & OPC Kit](https://figurich.com/personal-branding/): Organises your rhythm, perspective, content, and long-term expression into a stable structure with owned channels and connection paths.
-- [Companion Group](https://figurich.com/vip-companion/): The highest-touch support layer for people who know the direction but need feedback, Q&A, structure, and steady companionship while executing.
+## Projects
 
-## About
+- [UnimeType](https://unimetype.com): converts transliteration, polishes sentences, and explains messages from one Latin-character keyboard across iOS, Android, macOS, Windows, Linux, and ChromeOS
+- [Transliteration-2.0](https://huggingface.co/UnimeType/Transliteration-2.0-4B): open-weight 4B and [0.8B](https://huggingface.co/UnimeType/Transliteration-2.0-0.8B) models that turn Pinyin, Romaji, Hinglish and Arabizi into Chinese, Japanese, Hindi and Arabic text, including multi-clause sentences mixed with English, with an interactive [Playground](https://huggingface.co/spaces/UnimeType/Transliteration-Playground)
+- [Lexposer](https://lexposer.com): adaptive language learning inside stories through Lexposer Reader and the Lexweave exposure engine
+- Health Kit: Hermes health agent plus self-built nudge, focus control and slop control skills
+- [E-Stack](https://github.com/losdwind/estack): enterprise skills for AI use cases, human-AI workflows, pilots, metrics, and governance
+- Media Kit: video pipelines from product idea to demo video with [2-hour MVP](https://github.com/losdwind/2-hour-mvp), and from research to bilingual YouTube documentary with [HackStudio](https://github.com/losdwind/hackstudio-lite)
+- DeXposure: forecasts DeFi exposure networks with [DeXposure-FM](https://arxiv.org/abs/2602.03981) and issues auditable supervisory tickets with [DeXposure-Claw](https://arxiv.org/abs/2606.19501)
 
-Figurich (数字狂徒) approaches personal wellbeing through five layers — from calming digital noise (Focus Kit) to embedding AI health tracking in your home (OpenClaw), streamlining content output, building a personal brand, and offering ongoing human support. The products are designed to work together progressively but each can be adopted independently.
+## Pages
 
-## Links
+- [Home](https://www.figurich.com/): introduction and featured projects
+- [Projects](https://www.figurich.com/projects.html): all seven projects with links
 
-- Website: https://figurich.com
-- Newsletter: https://figurich.substack.com/
+## Contact & profiles
+
+- Email: aijieshu@figurich.com
+- GitHub: https://github.com/losdwind
+- LinkedIn: https://www.linkedin.com/in/aijie-shu-5420047a/
+- Writing: https://figurich.substack.com/
+- Paper: https://arxiv.org/abs/2606.19501
